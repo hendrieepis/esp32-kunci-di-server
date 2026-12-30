@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="ESP32-C6 mengirim kartu dan kalimat ke server, server memeriksa kartu dan jatah, lalu bertanya ke DeepSeek memakai kunci yang tersimpan di server">
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff4dc"/></marker></defs>
+<rect width="1200" height="560" rx="28" fill="#1b2850"/>
+<rect x="420" y="40" width="360" height="370" rx="24" fill="#1f5a58" stroke="#52d3a2" stroke-width="3"/>
+<text x="600" y="84" text-anchor="middle" font-size="28" font-weight="700" fill="#52d3a2">Server kita (Apps Script)</text>
+<g fill="#fff4dc"><rect x="40" y="105" width="270" height="130" rx="18"/><rect x="450" y="110" width="300" height="80" rx="16"/><rect x="450" y="210" width="300" height="80" rx="16"/><rect x="890" y="105" width="270" height="130" rx="18"/></g>
+<rect x="450" y="310" width="300" height="80" rx="16" fill="#ffb238"/>
+<g text-anchor="middle" fill="#1c2b33">
+<text x="175" y="148" font-size="26" font-weight="700">1. ESP32-C6</text><text x="175" y="182" font-size="20">membawa kartu,</text><text x="175" y="208" font-size="20">bukan kunci</text>
+<text x="600" y="143" font-size="24" font-weight="700">2. Kartunya cocok?</text><text x="600" y="172" font-size="19">kalau tidak, ditolak</text>
+<text x="600" y="243" font-size="24" font-weight="700">3. Jatahnya ada?</text><text x="600" y="272" font-size="19">50 kalimat sehari</text>
+<text x="600" y="343" font-size="24" font-weight="700">Kunci DeepSeek</text><text x="600" y="372" font-size="19">tidak pernah keluar ke alat</text>
+<text x="1025" y="148" font-size="26" font-weight="700">4. DeepSeek</text><text x="1025" y="182" font-size="20">menerjemahkan</text><text x="1025" y="208" font-size="20">jadi perintah</text>
+</g>
+<g fill="none" stroke="#fff4dc" stroke-width="5" marker-end="url(#p)"><path d="M314 150H412"/><path d="M784 150H882"/><path d="M1025 239V480H748"/><path d="M452 480H175V243"/></g>
+<rect x="456" y="436" width="288" height="88" rx="18" fill="#52d3a2"/>
+<g text-anchor="middle" fill="#1c2b33"><text x="600" y="472" font-size="23" font-weight="700">5. Disaring server</text><text x="600" y="503" font-size="19">nyala, mati, atau tolak</text></g>
+<g font-size="20" fill="#fff4dc" text-anchor="middle"><text x="313" y="466">diperiksa lagi di alat</text></g>
+</svg>
