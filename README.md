@@ -19,4 +19,4 @@ Baru pertama kali? Ikuti [langkah demi langkah](https://hendrieepis.github.io/es
 
 **Jangan dipakai untuk kompor, pemanas, atau kunci pintu.** AI bisa salah.
 
-Video: [episode 2 seri ESP32 + AI](https://youtu.be/g387uj4fuco). Lanjutan dari [esp32-remote-kalimat](https://github.com/hendrieepis/esp32-remote-kalimat). Lisensi: [MIT](LICENSE).
+Video: [episode 2 seri ESP32 + AI](https://youtu.be/RoitszPojYA). Lanjutan dari [esp32-remote-kalimat](https://github.com/hendrieepis/esp32-remote-kalimat). Lisensi: [MIT](LICENSE).

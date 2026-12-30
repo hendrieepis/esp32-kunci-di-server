@@ -28,4 +28,4 @@
 - [Mode JSON DeepSeek](https://api-docs.deepseek.com/guides/json_mode)
 - [RelayAman](https://github.com/hendrieepis/RelayAman)
 
-Videonya: [episode 2 seri ESP32 + AI](https://youtu.be/g387uj4fuco).
+Videonya: [episode 2 seri ESP32 + AI](https://youtu.be/RoitszPojYA).
