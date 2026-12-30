@@ -105,13 +105,11 @@ Kartunya telanjur masuk screenshot? Jalankan `buatKartu` sekali lagi. Yang lama 
 1. Di folder `include`, salin `secrets.example.h` menjadi `secrets.h`.
 2. Isi kelimanya, tanda kutipnya jangan dihapus:
 
-    ```cpp
-    #define WIFI_NAMA "Wi-Fi rumah nenek"
-    #define WIFI_SANDI "password-nya"
-    #define SERVER_URL "https://script.google.com/macros/s/.../exec"
-    #define NAMA_ALAT "rumah-nenek"
-    #define KARTU "kode panjang dari langkah 4"
-    ```
+        #define WIFI_NAMA "Wi-Fi rumah nenek"
+        #define WIFI_SANDI "password-nya"
+        #define SERVER_URL "https://script.google.com/macros/s/.../exec"
+        #define NAMA_ALAT "rumah-nenek"
+        #define KARTU "kode panjang dari langkah 4"
 
 3. Simpan, sambungkan papannya, lalu **Upload** dari PlatformIO dan buka **Monitor**.
 
