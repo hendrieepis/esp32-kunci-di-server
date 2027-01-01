@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-kunci-di-server/langkah/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Langkah demi langkah - Kunci AI di Server</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Langkah demi langkah";
+        var mkdocs_page_input_path = "langkah.md";
+        var mkdocs_page_url = "/esp32-kunci-di-server/langkah/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kunci AI di Server
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Langkah demi langkah</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-ambil-programnya">1. Ambil programnya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-buat-proyek-servernya">2. Buat proyek servernya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-simpan-kuncinya">3. Simpan kuncinya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-buat-kartu">4. Buat kartu</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-terbitkan-servernya">5. Terbitkan servernya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-isi-secretsh-dan-upload">6. Isi secrets.h dan upload</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#7-coba">7. Coba</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#8-jadi-maling">8. Jadi maling</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kunci AI di Server</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Langkah demi langkah</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="langkah-demi-langkah">Langkah demi langkah</h1>
+<p>Kerjakan berurutan. Tiap langkah ada tanda berhasilnya.</p>
+<table>
+<thead>
+<tr>
+<th>Langkah</th>
+<th>Hasilnya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#1-ambil-programnya">1. Ambil programnya</a></td>
+<td>kodenya ada di laptop</td>
+</tr>
+<tr>
+<td><a href="#2-buat-proyek-servernya">2. Buat proyek servernya</a></td>
+<td>kodenya ada di Google</td>
+</tr>
+<tr>
+<td><a href="#3-simpan-kuncinya">3. Simpan kuncinya</a></td>
+<td>dompetnya di server</td>
+</tr>
+<tr>
+<td><a href="#4-buat-kartu">4. Buat kartu</a></td>
+<td>alatnya punya kartu</td>
+</tr>
+<tr>
+<td><a href="#5-terbitkan-servernya">5. Terbitkan servernya</a></td>
+<td>server punya alamat</td>
+</tr>
+<tr>
+<td><a href="#6-isi-secretsh-dan-upload">6. Isi secrets.h dan upload</a></td>
+<td>alat tahu ke mana bertanya</td>
+</tr>
+<tr>
+<td><a href="#7-coba">7. Coba</a></td>
+<td><strong>klik! relay menyala</strong></td>
+</tr>
+<tr>
+<td><a href="#8-jadi-maling">8. Jadi maling</a></td>
+<td>terbukti kuncinya tidak ada</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-ambil-programnya">1. Ambil programnya</h2>
+<ol>
+<li>Di VS Code, tekan <code>Ctrl+Shift+P</code>, ketik <code>Git: Clone</code>, lalu tekan Enter.</li>
+<li>Tempel alamat ini, lalu tekan Enter: <code>https://github.com/hendrieepis/esp32-kunci-di-server.git</code></li>
+<li>Pilih folder tempat menyimpannya, lalu klik <strong>Open</strong>.</li>
+</ol>
+<p><strong>Berhasil kalau</strong> di sisi kiri terlihat folder <code>include</code>, <code>server</code>, dan <code>src</code>.</p>
+<h2 id="2-buat-proyek-servernya">2. Buat proyek servernya</h2>
+<ol>
+<li>
+<p>Buka <a href="https://script.google.com/">script.google.com</a>, lalu klik <strong>New project</strong>.</p>
+<p><img alt="Tombol New project" src="../gambar/01-proyek-baru.png" /></p>
+</li>
+<li>
+<p>Hapus semua isi <code>Code.gs</code> sampai kosong.</p>
+<p><img alt="Code.gs yang sudah dikosongkan" src="../gambar/02-kosongkan.png" /></p>
+</li>
+<li>
+<p>Tempel semua isi <code>server/Kode.gs</code>.</p>
+<p><img alt="Code.gs setelah ditempel" src="../gambar/03-tempel.png" /></p>
+</li>
+<li>
+<p>Klik "Untitled project" dan beri nama, misalnya <code>esp32-AI-server</code>.</p>
+</li>
+<li>Tekan <code>Ctrl+S</code>.</li>
+</ol>
+<p><strong>Berhasil kalau</strong> tulisan "Unsaved changes" hilang.</p>
+<h2 id="3-simpan-kuncinya">3. Simpan kuncinya</h2>
+<ol>
+<li>
+<p>Klik <strong>Project Settings</strong>, ikon gerigi di sisi kiri.</p>
+<p><img alt="Menu Project Settings" src="../gambar/04-project-settings.png" /></p>
+</li>
+<li>
+<p>Gulir ke paling bawah, sampai <strong>Script Properties</strong>, lalu klik <strong>Add script property</strong>.</p>
+<p><img alt="Tombol Add script property" src="../gambar/05-tambah-property.png" /></p>
+</li>
+<li>
+<p><strong>Property</strong> diisi <code>DEEPSEEK_API_KEY</code>, persis seperti itu. <strong>Value</strong> diisi kunci kalian, tanpa tanda kutip.</p>
+<p><img alt="Mengisi DEEPSEEK_API_KEY, kuncinya ditutup" src="../gambar/06-isi-kunci.png" /></p>
+</li>
+<li>
+<p>Klik <strong>Save script properties</strong>.</p>
+</li>
+</ol>
+<p><strong>Kenapa tidak ditulis di kode?</strong> Kode sering disalin, dibagikan, atau masuk screenshot. Kalau terpisah, kuncinya tidak ikut.</p>
+<h2 id="4-buat-kartu">4. Buat kartu</h2>
+<ol>
+<li>
+<p>Klik ikon <code>&lt; &gt;</code> untuk kembali ke kode (1). Buka pilihan fungsi (2), lalu pilih <strong>buatKartu</strong> (3).</p>
+<p><img alt="Memilih buatKartu" src="../gambar/07-pilih-buat-kartu.png" /></p>
+</li>
+<li>
+<p>Klik <strong>Run</strong>. Google meminta izin, jadi klik <strong>Review permissions</strong>, lalu pilih akun kalian.</p>
+<p><img alt="Tombol Review permissions" src="../gambar/08-review.png" /></p>
+</li>
+<li>
+<p>Muncul "Google hasn't verified this app"? Pastikan email yang tertulis email kalian sendiri. Klik <strong>Advanced</strong>, lalu <strong>Go to esp32-AI-server (unsafe)</strong>.</p>
+<p><img alt="Peringatan aplikasi belum diverifikasi" src="../gambar/09-belum-diverifikasi.png" /></p>
+<p><strong>Kenapa muncul?</strong> Karena program ini belum didaftarkan ke Google. Aman, karena yang membuat kalian sendiri. Kalau emailnya milik orang lain, jangan dilanjutkan.</p>
+</li>
+<li>
+<p>Izin yang diminta cuma <strong>Connect to an external service</strong>, yaitu untuk menghubungi DeepSeek. Klik <strong>Continue</strong>.</p>
+<p><img alt="Izin Connect to an external service" src="../gambar/10-izin.png" /></p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> kartunya muncul di <strong>Execution log</strong>. Salin kode panjang setelah <code>Kartu untuk rumah-nenek:</code>.</p>
+<p><img alt="Kartu di Execution log, nomornya ditutup" src="../gambar/11-kartu.png" /></p>
+<p>Kartunya telanjur masuk screenshot? Jalankan <code>buatKartu</code> sekali lagi. Yang lama langsung tidak berlaku.</p>
+<h2 id="5-terbitkan-servernya">5. Terbitkan servernya</h2>
+<ol>
+<li>Klik <strong>Deploy</strong>, lalu <strong>New deployment</strong>.</li>
+<li>Klik gerigi di sebelah <strong>Select type</strong>, pilih <strong>Web app</strong>.</li>
+<li>
+<p><strong>Execute as</strong> diisi <strong>Me</strong>, dan <strong>Who has access</strong> diisi <strong>Anyone</strong>. Lalu klik <strong>Deploy</strong>.</p>
+<p><img alt="Pengaturan deployment" src="../gambar/12-deploy.png" /></p>
+</li>
+<li>
+<p>Muncul <strong>Authorize access</strong>? Klik, lalu ulangi izinnya seperti di langkah 4.</p>
+<p><img alt="Tombol Authorize access" src="../gambar/13-authorize.png" /></p>
+</li>
+<li>
+<p>Salin <strong>Web app URL</strong> yang berakhiran <code>/exec</code>, lalu klik <strong>Done</strong>.</p>
+</li>
+</ol>
+<p><strong>Kenapa Anyone?</strong> ESP32 tidak bisa login Google. Jadi siapa saja boleh mengetuk, tapi yang tidak punya kartu tidak dibukakan.</p>
+<h2 id="6-isi-secretsh-dan-upload">6. Isi secrets.h dan upload</h2>
+<ol>
+<li>Di folder <code>include</code>, salin <code>secrets.example.h</code> menjadi <code>secrets.h</code>.</li>
+<li>
+<p>Isi kelimanya, tanda kutipnya jangan dihapus:</p>
+<pre><code>#define WIFI_NAMA "Wi-Fi rumah nenek"
+#define WIFI_SANDI "password-nya"
+#define SERVER_URL "https://script.google.com/macros/s/.../exec"
+#define NAMA_ALAT "rumah-nenek"
+#define KARTU "kode panjang dari langkah 4"
+</code></pre>
+</li>
+<li>
+<p>Simpan, sambungkan papannya, lalu <strong>Upload</strong> dari PlatformIO dan buka <strong>Monitor</strong>.</p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> di monitor muncul <code>Buka di HP: http://...</code></p>
+<p><code>NAMA_ALAT</code> di sini harus sama dengan yang di <code>Kode.gs</code>.</p>
+<h2 id="7-coba">7. Coba</h2>
+<p>Buka alamat tadi dari HP di Wi-Fi yang sama, lalu kirim <code>aku mau tidur, tapi masih gerah</code>.</p>
+<p><strong>Berhasil kalau</strong> relay berbunyi klik dan muncul "Kipas nyala 60 menit." Tunggu sekitar 4 sampai 6 detik, karena mampir dulu ke server.</p>
+<h2 id="8-jadi-maling">8. Jadi maling</h2>
+<p>Cari kunci di dalam firmware. Di Linux atau macOS, buka terminal di folder proyek:</p>
+<pre><code class="language-bash">strings .pio/build/c6/firmware.bin | grep sk-
+</code></pre>
+<p><strong>Berhasil kalau</strong> tidak ada kunci yang muncul.</p>
+<p>Sekarang anggap alatnya hilang. Di Apps Script, pilih <strong>cabutKartu</strong>, lalu <strong>Run</strong>. Kirim kalimat lagi dari HP: jawabannya "Kartu alat ini ditolak."</p>
+<p>Mau dipakai lagi? Jalankan <code>buatKartu</code>, isi kartu barunya di <code>secrets.h</code>, lalu upload.</p>
+<p><a class="tombol" href="../cara-kerja/">Lihat cara kerjanya</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../persiapan/" class="btn btn-neutral float-left" title="Yang disiapkan"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../cara-kerja/" class="btn btn-neutral float-right" title="Cara kerjanya">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-kunci-di-server" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../persiapan/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../cara-kerja/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

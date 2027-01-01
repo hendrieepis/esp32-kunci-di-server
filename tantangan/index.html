@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-kunci-di-server/tantangan/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tantangan - Kunci AI di Server</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tantangan";
+        var mkdocs_page_input_path = "tantangan.md";
+        var mkdocs_page_url = "/esp32-kunci-di-server/tantangan/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kunci AI di Server
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Tantangan</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-kartu-kedua">1. Kartu kedua</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-jatah-yang-berbeda">2. Jatah yang berbeda</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-siapa-yang-paling-boros">3. Siapa yang paling boros?</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kunci AI di Server</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Tantangan</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tantangan">Tantangan</h1>
+<h2 id="1-kartu-kedua">1. Kartu kedua</h2>
+<p>Ganti <code>NAMA_ALAT</code> di <code>Kode.gs</code> menjadi <code>kamar-adit</code>, simpan, lalu jalankan <code>buatKartu</code>. Kartu pertama tetap berlaku. Di <code>secrets.h</code> alat kedua, isi nama dan kartu yang baru.</p>
+<p><strong>Coba buktikan:</strong> cabut kartu yang satu, dan yang lain tetap jalan.</p>
+<h2 id="2-jatah-yang-berbeda">2. Jatah yang berbeda</h2>
+<p>Sekarang semua alat dapat 50 kalimat. Buat supaya tiap alat punya jatah sendiri. Petunjuk: di <code>ambilJatah</code>, nama alatnya sudah ada di <code>alat</code>.</p>
+<h2 id="3-siapa-yang-paling-boros">3. Siapa yang paling boros?</h2>
+<p>Pemakaian hari ini tersimpan di Script Properties dengan nama <code>PAKAI_</code> dan nama alatnya. Buat fungsi yang menampilkan semuanya di log.</p>
+<p>Setiap kali mengubah server, uji dulu di laptop. Perlu Node.js, tapi tidak perlu internet atau kunci:</p>
+<pre><code class="language-bash">node uji/uji_server.mjs
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../cara-kerja/" class="btn btn-neutral float-left" title="Cara kerjanya"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../masalah/" class="btn btn-neutral float-right" title="Kalau ada masalah">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-kunci-di-server" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../cara-kerja/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../masalah/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
